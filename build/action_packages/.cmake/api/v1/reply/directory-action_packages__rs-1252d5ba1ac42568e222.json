@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "action_packages__rs",
+		"source" : "/home/charan/turtle_artist_ws/build/action_packages/action_packages__rs"
+	}
+}

@@ -1,0 +1,7 @@
+string shape_name
+int64 side_size
+---
+string shape_name_complete
+---
+int64 side_complete
+int64 percentage_complete

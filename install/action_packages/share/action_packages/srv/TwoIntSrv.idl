@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from action_packages/srv/TwoIntSrv.srv
+// generated code does not contain a copyright notice
+
+
+module action_packages {
+  module srv {
+    struct TwoIntSrv_Request {
+      uint8 structure_needs_at_least_one_member;
+    };
+    struct TwoIntSrv_Response {
+      int16 dist;
+
+      int16 shapes;
+    };
+  };
+};

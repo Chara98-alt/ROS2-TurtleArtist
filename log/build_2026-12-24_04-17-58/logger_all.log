@@ -1,0 +1,202 @@
+[0.415s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--executor', 'sequential']
+[0.415s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='sequential', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7e55d3b52380>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7e55d3b51e10>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7e55d3b51e10>>, mixin_verb=('build',))
+[1.017s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.017s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.017s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.017s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.017s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.018s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.018s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/charan/turtle_artist_ws'
+[1.018s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.018s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.019s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.019s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.019s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.019s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.019s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.019s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.019s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.057s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.057s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.058s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.058s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.058s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.058s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.059s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.059s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.059s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.060s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.060s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.060s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.060s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.061s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.061s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.061s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.061s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.061s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.062s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.062s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.062s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.062s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.062s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.062s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.063s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.063s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.063s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.063s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.063s] Level 1:colcon.colcon_core.package_identification:_identify(src/action_packages) by extensions ['ignore', 'ignore_ament_install']
+[1.064s] Level 1:colcon.colcon_core.package_identification:_identify(src/action_packages) by extension 'ignore'
+[1.064s] Level 1:colcon.colcon_core.package_identification:_identify(src/action_packages) by extension 'ignore_ament_install'
+[1.064s] Level 1:colcon.colcon_core.package_identification:_identify(src/action_packages) by extensions ['colcon_pkg']
+[1.064s] Level 1:colcon.colcon_core.package_identification:_identify(src/action_packages) by extension 'colcon_pkg'
+[1.064s] Level 1:colcon.colcon_core.package_identification:_identify(src/action_packages) by extensions ['colcon_meta']
+[1.064s] Level 1:colcon.colcon_core.package_identification:_identify(src/action_packages) by extension 'colcon_meta'
+[1.065s] Level 1:colcon.colcon_core.package_identification:_identify(src/action_packages) by extensions ['ros']
+[1.065s] Level 1:colcon.colcon_core.package_identification:_identify(src/action_packages) by extension 'ros'
+[1.073s] DEBUG:colcon.colcon_core.package_identification:Package 'src/action_packages' with type 'ros.ament_cmake' and name 'action_packages'
+[1.074s] Level 1:colcon.colcon_core.package_identification:_identify(src/art_turtle) by extensions ['ignore', 'ignore_ament_install']
+[1.074s] Level 1:colcon.colcon_core.package_identification:_identify(src/art_turtle) by extension 'ignore'
+[1.074s] Level 1:colcon.colcon_core.package_identification:_identify(src/art_turtle) by extension 'ignore_ament_install'
+[1.074s] Level 1:colcon.colcon_core.package_identification:_identify(src/art_turtle) by extensions ['colcon_pkg']
+[1.075s] Level 1:colcon.colcon_core.package_identification:_identify(src/art_turtle) by extension 'colcon_pkg'
+[1.075s] Level 1:colcon.colcon_core.package_identification:_identify(src/art_turtle) by extensions ['colcon_meta']
+[1.075s] Level 1:colcon.colcon_core.package_identification:_identify(src/art_turtle) by extension 'colcon_meta'
+[1.075s] Level 1:colcon.colcon_core.package_identification:_identify(src/art_turtle) by extensions ['ros']
+[1.075s] Level 1:colcon.colcon_core.package_identification:_identify(src/art_turtle) by extension 'ros'
+[1.077s] DEBUG:colcon.colcon_core.package_identification:Package 'src/art_turtle' with type 'ros.ament_python' and name 'art_turtle'
+[1.078s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.078s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.078s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.078s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.078s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.168s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.168s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.174s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/charan/turtle_artist_ws/install
+[1.178s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 313 installed packages in /opt/ros/humble
+[1.183s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.322s] Level 5:colcon.colcon_core.verb:set package 'action_packages' build argument 'cmake_args' from command line to 'None'
+[1.322s] Level 5:colcon.colcon_core.verb:set package 'action_packages' build argument 'cmake_target' from command line to 'None'
+[1.322s] Level 5:colcon.colcon_core.verb:set package 'action_packages' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.322s] Level 5:colcon.colcon_core.verb:set package 'action_packages' build argument 'cmake_clean_cache' from command line to 'False'
+[1.322s] Level 5:colcon.colcon_core.verb:set package 'action_packages' build argument 'cmake_clean_first' from command line to 'False'
+[1.322s] Level 5:colcon.colcon_core.verb:set package 'action_packages' build argument 'cmake_force_configure' from command line to 'False'
+[1.322s] Level 5:colcon.colcon_core.verb:set package 'action_packages' build argument 'ament_cmake_args' from command line to 'None'
+[1.322s] Level 5:colcon.colcon_core.verb:set package 'action_packages' build argument 'catkin_cmake_args' from command line to 'None'
+[1.323s] Level 5:colcon.colcon_core.verb:set package 'action_packages' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.323s] DEBUG:colcon.colcon_core.verb:Building package 'action_packages' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/charan/turtle_artist_ws/build/action_packages', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/charan/turtle_artist_ws/install/action_packages', 'merge_install': False, 'path': '/home/charan/turtle_artist_ws/src/action_packages', 'symlink_install': False, 'test_result_base': None}
+[1.324s] Level 5:colcon.colcon_core.verb:set package 'art_turtle' build argument 'cmake_args' from command line to 'None'
+[1.324s] Level 5:colcon.colcon_core.verb:set package 'art_turtle' build argument 'cmake_target' from command line to 'None'
+[1.324s] Level 5:colcon.colcon_core.verb:set package 'art_turtle' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.324s] Level 5:colcon.colcon_core.verb:set package 'art_turtle' build argument 'cmake_clean_cache' from command line to 'False'
+[1.324s] Level 5:colcon.colcon_core.verb:set package 'art_turtle' build argument 'cmake_clean_first' from command line to 'False'
+[1.324s] Level 5:colcon.colcon_core.verb:set package 'art_turtle' build argument 'cmake_force_configure' from command line to 'False'
+[1.324s] Level 5:colcon.colcon_core.verb:set package 'art_turtle' build argument 'ament_cmake_args' from command line to 'None'
+[1.325s] Level 5:colcon.colcon_core.verb:set package 'art_turtle' build argument 'catkin_cmake_args' from command line to 'None'
+[1.325s] Level 5:colcon.colcon_core.verb:set package 'art_turtle' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.325s] DEBUG:colcon.colcon_core.verb:Building package 'art_turtle' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/charan/turtle_artist_ws/build/art_turtle', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/charan/turtle_artist_ws/install/art_turtle', 'merge_install': False, 'path': '/home/charan/turtle_artist_ws/src/art_turtle', 'symlink_install': False, 'test_result_base': None}
+[1.325s] INFO:colcon.colcon_core.executor:Executing jobs using 'sequential' executor
+[1.328s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'action_packages'
+[1.328s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/charan/turtle_artist_ws/src/action_packages' with build type 'ament_cmake'
+[1.328s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/charan/turtle_artist_ws/src/action_packages'
+[1.335s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.335s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.335s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.361s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/charan/turtle_artist_ws/build/action_packages': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/charan/turtle_artist_ws/install/art_turtle:/opt/ros/humble /usr/bin/cmake --build /home/charan/turtle_artist_ws/build/action_packages -- -j12 -l12
+[2.568s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/charan/turtle_artist_ws/build/action_packages' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/charan/turtle_artist_ws/install/art_turtle:/opt/ros/humble /usr/bin/cmake --build /home/charan/turtle_artist_ws/build/action_packages -- -j12 -l12
+[2.598s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/charan/turtle_artist_ws/build/action_packages': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/charan/turtle_artist_ws/install/art_turtle:/opt/ros/humble /usr/bin/cmake --install /home/charan/turtle_artist_ws/build/action_packages
+[2.787s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(action_packages)
+[2.795s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/charan/turtle_artist_ws/build/action_packages' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/charan/turtle_artist_ws/install/art_turtle:/opt/ros/humble /usr/bin/cmake --install /home/charan/turtle_artist_ws/build/action_packages
+[2.801s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/action_packages' for CMake module files
+[2.803s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/action_packages' for CMake config files
+[2.804s] Level 1:colcon.colcon_core.shell:create_environment_hook('action_packages', 'cmake_prefix_path')
+[2.805s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/hook/cmake_prefix_path.ps1'
+[2.807s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/hook/cmake_prefix_path.dsv'
+[2.808s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/hook/cmake_prefix_path.sh'
+[2.811s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/action_packages/lib'
+[2.812s] Level 1:colcon.colcon_core.shell:create_environment_hook('action_packages', 'ld_library_path_lib')
+[2.813s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/hook/ld_library_path_lib.ps1'
+[2.814s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/hook/ld_library_path_lib.dsv'
+[2.816s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/hook/ld_library_path_lib.sh'
+[2.817s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/action_packages/bin'
+[2.817s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/action_packages/lib/pkgconfig/action_packages.pc'
+[2.818s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/action_packages/lib/python3.10/site-packages'
+[2.819s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/action_packages/bin'
+[2.821s] INFO:colcon.colcon_core.shell:Creating package script '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/package.ps1'
+[2.825s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/package.dsv'
+[2.827s] INFO:colcon.colcon_core.shell:Creating package script '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/package.sh'
+[2.830s] INFO:colcon.colcon_core.shell:Creating package script '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/package.bash'
+[2.833s] INFO:colcon.colcon_core.shell:Creating package script '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/package.zsh'
+[2.835s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/charan/turtle_artist_ws/install/action_packages/share/colcon-core/packages/action_packages)
+[2.838s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(action_packages)
+[2.838s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/action_packages' for CMake module files
+[2.841s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/action_packages' for CMake config files
+[2.841s] Level 1:colcon.colcon_core.shell:create_environment_hook('action_packages', 'cmake_prefix_path')
+[2.842s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/hook/cmake_prefix_path.ps1'
+[2.843s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/hook/cmake_prefix_path.dsv'
+[2.845s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/hook/cmake_prefix_path.sh'
+[2.847s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/action_packages/lib'
+[2.847s] Level 1:colcon.colcon_core.shell:create_environment_hook('action_packages', 'ld_library_path_lib')
+[2.848s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/hook/ld_library_path_lib.ps1'
+[2.849s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/hook/ld_library_path_lib.dsv'
+[2.850s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/hook/ld_library_path_lib.sh'
+[2.852s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/action_packages/bin'
+[2.852s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/action_packages/lib/pkgconfig/action_packages.pc'
+[2.853s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/action_packages/lib/python3.10/site-packages'
+[2.854s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/action_packages/bin'
+[2.856s] INFO:colcon.colcon_core.shell:Creating package script '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/package.ps1'
+[2.858s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/package.dsv'
+[2.860s] INFO:colcon.colcon_core.shell:Creating package script '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/package.sh'
+[2.862s] INFO:colcon.colcon_core.shell:Creating package script '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/package.bash'
+[2.863s] INFO:colcon.colcon_core.shell:Creating package script '/home/charan/turtle_artist_ws/install/action_packages/share/action_packages/package.zsh'
+[2.865s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/charan/turtle_artist_ws/install/action_packages/share/colcon-core/packages/action_packages)
+[2.865s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'action_packages' finished with '0'
+[2.865s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'art_turtle'
+[2.866s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/charan/turtle_artist_ws/src/art_turtle' with build type 'ament_python'
+[2.866s] Level 1:colcon.colcon_core.shell:create_environment_hook('art_turtle', 'ament_prefix_path')
+[2.867s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/charan/turtle_artist_ws/install/art_turtle/share/art_turtle/hook/ament_prefix_path.ps1'
+[2.869s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/charan/turtle_artist_ws/install/art_turtle/share/art_turtle/hook/ament_prefix_path.dsv'
+[2.871s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/charan/turtle_artist_ws/install/art_turtle/share/art_turtle/hook/ament_prefix_path.sh'
+[2.873s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.873s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.850s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/charan/turtle_artist_ws/src/art_turtle'
+[3.851s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.851s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.168s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: install_scripts, update_catalog, alias, bdist, dist_info, check, egg_info, install_headers, upload, saveopts, clean, upload_docs, bdist_egg, compile_catalog, bdist_rpm, sdist, build_scripts, easy_install, setopt, bdist_dumb, extract_messages, build, install_data, build_ext, symlink_data, init_catalog, build_clib, rotate, build_py, develop, install_lib, install, test, register, install_egg_info
+[5.175s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/charan/turtle_artist_ws/src/art_turtle': PYTHONPATH=/home/charan/turtle_artist_ws/build/art_turtle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/charan/turtle_artist_ws/install/art_turtle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/art_turtle build --build-base /home/charan/turtle_artist_ws/build/art_turtle/build install --record /home/charan/turtle_artist_ws/build/art_turtle/install.log --install-scripts $base/lib/art_turtle --single-version-externally-managed install_data
+[6.264s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/art_turtle' for CMake module files
+[6.266s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/charan/turtle_artist_ws/src/art_turtle' returned '0': PYTHONPATH=/home/charan/turtle_artist_ws/build/art_turtle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/charan/turtle_artist_ws/install/art_turtle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/art_turtle build --build-base /home/charan/turtle_artist_ws/build/art_turtle/build install --record /home/charan/turtle_artist_ws/build/art_turtle/install.log --install-scripts $base/lib/art_turtle --single-version-externally-managed install_data
+[6.267s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/art_turtle' for CMake config files
+[6.269s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/art_turtle/lib'
+[6.269s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/art_turtle/bin'
+[6.269s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/art_turtle/lib/pkgconfig/art_turtle.pc'
+[6.270s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/art_turtle/lib/python3.10/site-packages'
+[6.270s] Level 1:colcon.colcon_core.shell:create_environment_hook('art_turtle', 'pythonpath')
+[6.271s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/charan/turtle_artist_ws/install/art_turtle/share/art_turtle/hook/pythonpath.ps1'
+[6.273s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/charan/turtle_artist_ws/install/art_turtle/share/art_turtle/hook/pythonpath.dsv'
+[6.274s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/charan/turtle_artist_ws/install/art_turtle/share/art_turtle/hook/pythonpath.sh'
+[6.277s] Level 1:colcon.colcon_core.environment:checking '/home/charan/turtle_artist_ws/install/art_turtle/bin'
+[6.277s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(art_turtle)
+[6.278s] INFO:colcon.colcon_core.shell:Creating package script '/home/charan/turtle_artist_ws/install/art_turtle/share/art_turtle/package.ps1'
+[6.280s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/charan/turtle_artist_ws/install/art_turtle/share/art_turtle/package.dsv'
+[6.282s] INFO:colcon.colcon_core.shell:Creating package script '/home/charan/turtle_artist_ws/install/art_turtle/share/art_turtle/package.sh'
+[6.283s] INFO:colcon.colcon_core.shell:Creating package script '/home/charan/turtle_artist_ws/install/art_turtle/share/art_turtle/package.bash'
+[6.285s] INFO:colcon.colcon_core.shell:Creating package script '/home/charan/turtle_artist_ws/install/art_turtle/share/art_turtle/package.zsh'
+[6.286s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/charan/turtle_artist_ws/install/art_turtle/share/colcon-core/packages/art_turtle)
+[6.287s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'art_turtle' finished with '0'
+[6.287s] DEBUG:colcon.colcon_core.executor.sequential:closing loop
+[6.288s] DEBUG:colcon.colcon_core.executor.sequential:loop closed
+[6.288s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[6.306s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[6.306s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[6.306s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[6.341s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[6.343s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/charan/turtle_artist_ws/install/local_setup.ps1'
+[6.346s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/charan/turtle_artist_ws/install/_local_setup_util_ps1.py'
+[6.351s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/charan/turtle_artist_ws/install/setup.ps1'
+[6.356s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/charan/turtle_artist_ws/install/local_setup.sh'
+[6.358s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/charan/turtle_artist_ws/install/_local_setup_util_sh.py'
+[6.360s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/charan/turtle_artist_ws/install/setup.sh'
+[6.364s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/charan/turtle_artist_ws/install/local_setup.bash'
+[6.366s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/charan/turtle_artist_ws/install/setup.bash'
+[6.369s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/charan/turtle_artist_ws/install/local_setup.zsh'
+[6.371s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/charan/turtle_artist_ws/install/setup.zsh'

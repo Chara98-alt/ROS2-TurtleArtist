@@ -1,0 +1,201 @@
+[0.000000] (-) TimerEvent: {}
+[0.001859] (action_packages) JobQueued: {'identifier': 'action_packages', 'dependencies': OrderedDict()}
+[0.002011] (art_turtle) JobQueued: {'identifier': 'art_turtle', 'dependencies': OrderedDict()}
+[0.002093] (action_packages) JobStarted: {'identifier': 'action_packages'}
+[0.097890] (action_packages) JobProgress: {'identifier': 'action_packages', 'progress': 'cmake'}
+[0.099162] (action_packages) Command: {'cmd': ['/usr/bin/cmake', '/home/charan/turtle_artist_ws/src/action_packages', '-DCMAKE_INSTALL_PREFIX=/home/charan/turtle_artist_ws/install/action_packages'], 'cwd': '/home/charan/turtle_artist_ws/build/action_packages', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'charan'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/charan'), ('OLDPWD', '/home/charan/turtle_artist_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2015'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'charan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'charan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/charan/.local/bin:/home/charan/.local/bin:/home/charan/.hf/bin:/opt/ros/humble/bin:/home/charan/.local/bin:/home/charan/.cargo/bin:/home/charan/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/nvim-linux-x86_64/bin'), ('SESSION_MANAGER', 'local/charan-G3-3500:@/tmp/.ICE-unix/1990,unix/charan-G3-3500:/tmp/.ICE-unix/1990'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/95406a4a_5e12_4c28_8668_a0cfcb6be80c'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.2LRL03'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.124'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/charan/turtle_artist_ws/build/action_packages'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.101720] (-) TimerEvent: {}
+[0.202265] (-) TimerEvent: {}
+[0.303165] (-) TimerEvent: {}
+[0.403997] (-) TimerEvent: {}
+[0.504642] (-) TimerEvent: {}
+[0.606427] (-) TimerEvent: {}
+[0.707070] (-) TimerEvent: {}
+[0.807746] (-) TimerEvent: {}
+[0.908648] (-) TimerEvent: {}
+[1.009410] (-) TimerEvent: {}
+[1.110057] (-) TimerEvent: {}
+[1.210948] (-) TimerEvent: {}
+[1.311582] (-) TimerEvent: {}
+[1.412460] (-) TimerEvent: {}
+[1.513138] (-) TimerEvent: {}
+[1.614005] (-) TimerEvent: {}
+[1.714635] (-) TimerEvent: {}
+[1.815529] (-) TimerEvent: {}
+[1.916440] (-) TimerEvent: {}
+[1.994228] (action_packages) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[2.016726] (-) TimerEvent: {}
+[2.117379] (-) TimerEvent: {}
+[2.218089] (-) TimerEvent: {}
+[2.318752] (-) TimerEvent: {}
+[2.419472] (-) TimerEvent: {}
+[2.520373] (-) TimerEvent: {}
+[2.621005] (-) TimerEvent: {}
+[2.721899] (-) TimerEvent: {}
+[2.822520] (-) TimerEvent: {}
+[2.915742] (action_packages) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[2.922685] (-) TimerEvent: {}
+[2.994516] (action_packages) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[3.022963] (-) TimerEvent: {}
+[3.123666] (-) TimerEvent: {}
+[3.224303] (-) TimerEvent: {}
+[3.319932] (action_packages) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[3.324424] (-) TimerEvent: {}
+[3.347856] (action_packages) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[3.349151] (action_packages) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[3.372548] (action_packages) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[3.387990] (action_packages) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.424561] (-) TimerEvent: {}
+[3.525074] (-) TimerEvent: {}
+[3.625688] (-) TimerEvent: {}
+[3.667485] (action_packages) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.696282] (action_packages) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.697263] (action_packages) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.698915] (action_packages) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.726124] (-) TimerEvent: {}
+[3.806190] (action_packages) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[3.826567] (-) TimerEvent: {}
+[3.927240] (-) TimerEvent: {}
+[4.027860] (-) TimerEvent: {}
+[4.128380] (-) TimerEvent: {}
+[4.228942] (-) TimerEvent: {}
+[4.329540] (-) TimerEvent: {}
+[4.430151] (-) TimerEvent: {}
+[4.450752] (action_packages) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[4.530343] (-) TimerEvent: {}
+[4.630918] (-) TimerEvent: {}
+[4.731713] (-) TimerEvent: {}
+[4.832460] (-) TimerEvent: {}
+[4.899190] (action_packages) StdoutLine: {'line': b'-- Found rclpy: 3.3.22 (/opt/ros/humble/share/rclpy/cmake)\n'}
+[4.932708] (-) TimerEvent: {}
+[4.965260] (action_packages) StdoutLine: {'line': b'-- Found turtlesim: 1.4.3 (/opt/ros/humble/share/turtlesim/cmake)\n'}
+[5.032937] (-) TimerEvent: {}
+[5.133499] (-) TimerEvent: {}
+[5.234145] (-) TimerEvent: {}
+[5.263558] (action_packages) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[5.318800] (action_packages) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[5.334344] (-) TimerEvent: {}
+[5.358082] (action_packages) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[5.434535] (-) TimerEvent: {}
+[5.455627] (action_packages) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[5.534693] (-) TimerEvent: {}
+[5.583410] (action_packages) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[5.634849] (-) TimerEvent: {}
+[5.735358] (-) TimerEvent: {}
+[5.831144] (action_packages) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[5.835551] (-) TimerEvent: {}
+[5.936171] (-) TimerEvent: {}
+[6.036727] (-) TimerEvent: {}
+[6.137302] (-) TimerEvent: {}
+[6.203918] (action_packages) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[6.207952] (action_packages) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[6.212654] (action_packages) StdoutLine: {'line': b'-- Configuring done\n'}
+[6.222709] (action_packages) StdoutLine: {'line': b'-- Generating done\n'}
+[6.229017] (action_packages) StdoutLine: {'line': b'-- Build files have been written to: /home/charan/turtle_artist_ws/build/action_packages\n'}
+[6.237452] (-) TimerEvent: {}
+[6.245393] (action_packages) CommandEnded: {'returncode': 0}
+[6.250623] (action_packages) JobProgress: {'identifier': 'action_packages', 'progress': 'build'}
+[6.251372] (action_packages) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/charan/turtle_artist_ws/build/action_packages', '--', '-j12', '-l12'], 'cwd': '/home/charan/turtle_artist_ws/build/action_packages', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'charan'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/charan'), ('OLDPWD', '/home/charan/turtle_artist_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2015'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'charan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'charan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/charan/.local/bin:/home/charan/.local/bin:/home/charan/.hf/bin:/opt/ros/humble/bin:/home/charan/.local/bin:/home/charan/.cargo/bin:/home/charan/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/nvim-linux-x86_64/bin'), ('SESSION_MANAGER', 'local/charan-G3-3500:@/tmp/.ICE-unix/1990,unix/charan-G3-3500:/tmp/.ICE-unix/1990'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/95406a4a_5e12_4c28_8668_a0cfcb6be80c'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.2LRL03'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.124'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/charan/turtle_artist_ws/build/action_packages'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[6.337616] (-) TimerEvent: {}
+[6.359012] (action_packages) CommandEnded: {'returncode': 0}
+[6.360959] (action_packages) JobProgress: {'identifier': 'action_packages', 'progress': 'install'}
+[6.389734] (action_packages) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/charan/turtle_artist_ws/build/action_packages'], 'cwd': '/home/charan/turtle_artist_ws/build/action_packages', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'charan'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/charan'), ('OLDPWD', '/home/charan/turtle_artist_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2015'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'charan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'charan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/charan/.local/bin:/home/charan/.local/bin:/home/charan/.hf/bin:/opt/ros/humble/bin:/home/charan/.local/bin:/home/charan/.cargo/bin:/home/charan/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/nvim-linux-x86_64/bin'), ('SESSION_MANAGER', 'local/charan-G3-3500:@/tmp/.ICE-unix/1990,unix/charan-G3-3500:/tmp/.ICE-unix/1990'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/95406a4a_5e12_4c28_8668_a0cfcb6be80c'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.2LRL03'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.124'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/charan/turtle_artist_ws/build/action_packages'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[6.410451] (action_packages) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.411169] (action_packages) StdoutLine: {'line': b'-- Installing: /home/charan/turtle_artist_ws/install/action_packages/share/ament_index/resource_index/package_run_dependencies/action_packages\n'}
+[6.411911] (action_packages) StdoutLine: {'line': b'-- Installing: /home/charan/turtle_artist_ws/install/action_packages/share/ament_index/resource_index/parent_prefix_path/action_packages\n'}
+[6.412543] (action_packages) StdoutLine: {'line': b'-- Installing: /home/charan/turtle_artist_ws/install/action_packages/share/action_packages/environment/ament_prefix_path.sh\n'}
+[6.413111] (action_packages) StdoutLine: {'line': b'-- Installing: /home/charan/turtle_artist_ws/install/action_packages/share/action_packages/environment/ament_prefix_path.dsv\n'}
+[6.413687] (action_packages) StdoutLine: {'line': b'-- Installing: /home/charan/turtle_artist_ws/install/action_packages/share/action_packages/environment/path.sh\n'}
+[6.414305] (action_packages) StdoutLine: {'line': b'-- Installing: /home/charan/turtle_artist_ws/install/action_packages/share/action_packages/environment/path.dsv\n'}
+[6.414748] (action_packages) StdoutLine: {'line': b'-- Installing: /home/charan/turtle_artist_ws/install/action_packages/share/action_packages/local_setup.bash\n'}
+[6.415264] (action_packages) StdoutLine: {'line': b'-- Installing: /home/charan/turtle_artist_ws/install/action_packages/share/action_packages/local_setup.sh\n'}
+[6.415707] (action_packages) StdoutLine: {'line': b'-- Installing: /home/charan/turtle_artist_ws/install/action_packages/share/action_packages/local_setup.zsh\n'}
+[6.416085] (action_packages) StdoutLine: {'line': b'-- Installing: /home/charan/turtle_artist_ws/install/action_packages/share/action_packages/local_setup.dsv\n'}
+[6.416517] (action_packages) StdoutLine: {'line': b'-- Installing: /home/charan/turtle_artist_ws/install/action_packages/share/action_packages/package.dsv\n'}
+[6.417093] (action_packages) StdoutLine: {'line': b'-- Installing: /home/charan/turtle_artist_ws/install/action_packages/share/ament_index/resource_index/packages/action_packages\n'}
+[6.417686] (action_packages) StdoutLine: {'line': b'-- Installing: /home/charan/turtle_artist_ws/install/action_packages/share/action_packages/cmake/action_packagesConfig.cmake\n'}
+[6.418279] (action_packages) StdoutLine: {'line': b'-- Installing: /home/charan/turtle_artist_ws/install/action_packages/share/action_packages/cmake/action_packagesConfig-version.cmake\n'}
+[6.418785] (action_packages) StdoutLine: {'line': b'-- Installing: /home/charan/turtle_artist_ws/install/action_packages/share/action_packages/package.xml\n'}
+[6.422876] (action_packages) CommandEnded: {'returncode': 0}
+[6.437847] (-) TimerEvent: {}
+[6.538729] (-) TimerEvent: {}
+[6.639623] (-) TimerEvent: {}
+[6.724283] (action_packages) JobEnded: {'identifier': 'action_packages', 'rc': 0}
+[6.725405] (art_turtle) JobStarted: {'identifier': 'art_turtle'}
+[6.739777] (-) TimerEvent: {}
+[6.840401] (-) TimerEvent: {}
+[6.940962] (-) TimerEvent: {}
+[7.041498] (-) TimerEvent: {}
+[7.142035] (-) TimerEvent: {}
+[7.242575] (-) TimerEvent: {}
+[7.343139] (-) TimerEvent: {}
+[7.443700] (-) TimerEvent: {}
+[7.544437] (-) TimerEvent: {}
+[7.645003] (-) TimerEvent: {}
+[7.745533] (-) TimerEvent: {}
+[7.846083] (-) TimerEvent: {}
+[7.946621] (-) TimerEvent: {}
+[8.047185] (-) TimerEvent: {}
+[8.147732] (-) TimerEvent: {}
+[8.248303] (-) TimerEvent: {}
+[8.348846] (-) TimerEvent: {}
+[8.449415] (-) TimerEvent: {}
+[8.549966] (-) TimerEvent: {}
+[8.650577] (-) TimerEvent: {}
+[8.751217] (-) TimerEvent: {}
+[8.852010] (-) TimerEvent: {}
+[8.952565] (-) TimerEvent: {}
+[9.053445] (-) TimerEvent: {}
+[9.154304] (-) TimerEvent: {}
+[9.254916] (-) TimerEvent: {}
+[9.355788] (-) TimerEvent: {}
+[9.456354] (-) TimerEvent: {}
+[9.556973] (-) TimerEvent: {}
+[9.657925] (-) TimerEvent: {}
+[9.758492] (-) TimerEvent: {}
+[9.859119] (-) TimerEvent: {}
+[9.872469] (art_turtle) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/art_turtle', 'build', '--build-base', '/home/charan/turtle_artist_ws/build/art_turtle/build', 'install', '--record', '/home/charan/turtle_artist_ws/build/art_turtle/install.log', '--install-scripts', '$base/lib/art_turtle', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/charan/turtle_artist_ws/src/art_turtle', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'charan'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/charan'), ('OLDPWD', '/home/charan/turtle_artist_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2015'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'charan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'charan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/charan/.local/bin:/home/charan/.local/bin:/home/charan/.hf/bin:/opt/ros/humble/bin:/home/charan/.local/bin:/home/charan/.cargo/bin:/home/charan/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/nvim-linux-x86_64/bin'), ('SESSION_MANAGER', 'local/charan-G3-3500:@/tmp/.ICE-unix/1990,unix/charan-G3-3500:/tmp/.ICE-unix/1990'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/95406a4a_5e12_4c28_8668_a0cfcb6be80c'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.2LRL03'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.124'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/charan/turtle_artist_ws/build/art_turtle'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/charan/turtle_artist_ws/build/art_turtle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/charan/turtle_artist_ws/install/art_turtle/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800')]), 'shell': False}
+[9.959290] (-) TimerEvent: {}
+[10.059835] (-) TimerEvent: {}
+[10.160395] (-) TimerEvent: {}
+[10.260953] (-) TimerEvent: {}
+[10.361493] (-) TimerEvent: {}
+[10.462036] (-) TimerEvent: {}
+[10.562617] (-) TimerEvent: {}
+[10.663289] (-) TimerEvent: {}
+[10.747701] (art_turtle) StdoutLine: {'line': b'running egg_info\n'}
+[10.749678] (art_turtle) StdoutLine: {'line': b'creating ../../build/art_turtle/art_turtle.egg-info\n'}
+[10.750245] (art_turtle) StdoutLine: {'line': b'writing ../../build/art_turtle/art_turtle.egg-info/PKG-INFO\n'}
+[10.750951] (art_turtle) StdoutLine: {'line': b'writing dependency_links to ../../build/art_turtle/art_turtle.egg-info/dependency_links.txt\n'}
+[10.751487] (art_turtle) StdoutLine: {'line': b'writing entry points to ../../build/art_turtle/art_turtle.egg-info/entry_points.txt\n'}
+[10.751835] (art_turtle) StdoutLine: {'line': b'writing requirements to ../../build/art_turtle/art_turtle.egg-info/requires.txt\n'}
+[10.752389] (art_turtle) StdoutLine: {'line': b'writing top-level names to ../../build/art_turtle/art_turtle.egg-info/top_level.txt\n'}
+[10.752803] (art_turtle) StdoutLine: {'line': b"writing manifest file '../../build/art_turtle/art_turtle.egg-info/SOURCES.txt'\n"}
+[10.757434] (art_turtle) StdoutLine: {'line': b"reading manifest file '../../build/art_turtle/art_turtle.egg-info/SOURCES.txt'\n"}
+[10.759942] (art_turtle) StdoutLine: {'line': b"writing manifest file '../../build/art_turtle/art_turtle.egg-info/SOURCES.txt'\n"}
+[10.760522] (art_turtle) StdoutLine: {'line': b'running build\n'}
+[10.761009] (art_turtle) StdoutLine: {'line': b'running build_py\n'}
+[10.761260] (art_turtle) StdoutLine: {'line': b'creating /home/charan/turtle_artist_ws/build/art_turtle/build\n'}
+[10.761487] (art_turtle) StdoutLine: {'line': b'creating /home/charan/turtle_artist_ws/build/art_turtle/build/lib\n'}
+[10.761713] (art_turtle) StdoutLine: {'line': b'creating /home/charan/turtle_artist_ws/build/art_turtle/build/lib/art_turtle\n'}
+[10.762141] (art_turtle) StdoutLine: {'line': b'copying art_turtle/__init__.py -> /home/charan/turtle_artist_ws/build/art_turtle/build/lib/art_turtle\n'}
+[10.762586] (art_turtle) StdoutLine: {'line': b'running install\n'}
+[10.763011] (art_turtle) StdoutLine: {'line': b'running install_lib\n'}
+[10.763374] (-) TimerEvent: {}
+[10.765414] (art_turtle) StdoutLine: {'line': b'creating /home/charan/turtle_artist_ws/install/art_turtle/lib/python3.10/site-packages/art_turtle\n'}
+[10.765896] (art_turtle) StdoutLine: {'line': b'copying /home/charan/turtle_artist_ws/build/art_turtle/build/lib/art_turtle/__init__.py -> /home/charan/turtle_artist_ws/install/art_turtle/lib/python3.10/site-packages/art_turtle\n'}
+[10.767249] (art_turtle) StdoutLine: {'line': b'byte-compiling /home/charan/turtle_artist_ws/install/art_turtle/lib/python3.10/site-packages/art_turtle/__init__.py to __init__.cpython-310.pyc\n'}
+[10.767784] (art_turtle) StdoutLine: {'line': b'running install_data\n'}
+[10.768288] (art_turtle) StdoutLine: {'line': b'creating /home/charan/turtle_artist_ws/install/art_turtle/share/ament_index\n'}
+[10.768645] (art_turtle) StdoutLine: {'line': b'creating /home/charan/turtle_artist_ws/install/art_turtle/share/ament_index/resource_index\n'}
+[10.768916] (art_turtle) StdoutLine: {'line': b'creating /home/charan/turtle_artist_ws/install/art_turtle/share/ament_index/resource_index/packages\n'}
+[10.769442] (art_turtle) StdoutLine: {'line': b'copying resource/art_turtle -> /home/charan/turtle_artist_ws/install/art_turtle/share/ament_index/resource_index/packages\n'}
+[10.769772] (art_turtle) StdoutLine: {'line': b'copying package.xml -> /home/charan/turtle_artist_ws/install/art_turtle/share/art_turtle\n'}
+[10.770052] (art_turtle) StdoutLine: {'line': b'running install_egg_info\n'}
+[10.775161] (art_turtle) StdoutLine: {'line': b'Copying ../../build/art_turtle/art_turtle.egg-info to /home/charan/turtle_artist_ws/install/art_turtle/lib/python3.10/site-packages/art_turtle-0.0.0-py3.10.egg-info\n'}
+[10.777927] (art_turtle) StdoutLine: {'line': b'running install_scripts\n'}
+[10.849052] (art_turtle) StdoutLine: {'line': b"writing list of installed files to '/home/charan/turtle_artist_ws/build/art_turtle/install.log'\n"}
+[10.863582] (-) TimerEvent: {}
+[10.910112] (art_turtle) CommandEnded: {'returncode': 0}
+[10.930543] (art_turtle) JobEnded: {'identifier': 'art_turtle', 'rc': 0}
+[10.932273] (-) EventReactorShutdown: {}

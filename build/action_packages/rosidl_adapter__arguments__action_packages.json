@@ -1,0 +1,8 @@
+{
+  "package_name": "action_packages",
+  "non_idl_tuples": [
+    "/home/charan/turtle_artist_ws/src/action_packages:action/ShapeDraw.action",
+    "/home/charan/turtle_artist_ws/src/action_packages:msg/TwoInt.msg",
+    "/home/charan/turtle_artist_ws/src/action_packages:srv/TwoIntSrv.srv"
+  ]
+}

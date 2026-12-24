@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-64ba22cbe3bd6add1932.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "action_packages__py",
+					"jsonFile" : "directory-action_packages__py-6ecc6ff6c0b0eea6f9aa.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/charan/turtle_artist_ws/build/action_packages/action_packages__py",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"build" : "action_packages__rs",
+					"jsonFile" : "directory-action_packages__rs-1252d5ba1ac42568e222.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/charan/turtle_artist_ws/build/action_packages/action_packages__rs",
+					"targetIndexes" : 
+					[
+						14
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "action_packages",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "action_packages::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-action_packages-8951aab1705f79615afc.json",
+					"name" : "action_packages",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "action_packages__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-action_packages__cpp-3e7540bbd01b5f3c6e7c.json",
+					"name" : "action_packages__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "action_packages__py::@067afbc744f5cb7d1316",
+					"jsonFile" : "target-action_packages__py-50c958496b5a0d4dcac4.json",
+					"name" : "action_packages__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "action_packages__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-action_packages__rosidl_generator_c-526112cba087d53ab849.json",
+					"name" : "action_packages__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "action_packages__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-action_packages__rosidl_generator_py-276f079f7eca810488d4.json",
+					"name" : "action_packages__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "action_packages__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-action_packages__rosidl_typesupport_c-52a40f31b9048c15957b.json",
+					"name" : "action_packages__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "action_packages__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-action_packages__rosidl_typesupport_c__pyext-c0cf79c2647f62d8f303.json",
+					"name" : "action_packages__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "action_packages__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-action_packages__rosidl_typesupport_cpp-3a3db0163f1f82a7f7a2.json",
+					"name" : "action_packages__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "action_packages__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-action_packages__rosidl_typesupport_fastrtps_c-c85e40486a42cb9d86c9.json",
+					"name" : "action_packages__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "action_packages__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-action_packages__rosidl_typesupport_fastrtps_c__pyext-f221b9c0ddea46e92918.json",
+					"name" : "action_packages__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "action_packages__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-action_packages__rosidl_typesupport_fastrtps_cpp-e5788b8028e0cc543eae.json",
+					"name" : "action_packages__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "action_packages__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-action_packages__rosidl_typesupport_introspection_c-bc8ece98cd1418e30df6.json",
+					"name" : "action_packages__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "action_packages__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-action_packages__rosidl_typesupport_introspection_c__pyext-d3f626a3e378c0b48728.json",
+					"name" : "action_packages__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "action_packages__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-action_packages__rosidl_typesupport_introspection_cpp-66a7a3eae8e21abed5f4.json",
+					"name" : "action_packages__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "action_packages__rs::@43bc3e20acd97d489754",
+					"jsonFile" : "target-action_packages__rs-85aed5ef9138417a8073.json",
+					"name" : "action_packages__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "action_packages_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-action_packages_uninstall-2ebe98bfd08aa9af2a87.json",
+					"name" : "action_packages_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_action_packages_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_action_packages_egg-bce5fa11e302f406c4b4.json",
+					"name" : "ament_cmake_python_build_action_packages_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_action_packages::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_action_packages-e59e86f0f8ee7c417a54.json",
+					"name" : "ament_cmake_python_copy_action_packages",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-be92a7f9e4a30e29f4ee.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/charan/turtle_artist_ws/build/action_packages",
+		"source" : "/home/charan/turtle_artist_ws/src/action_packages"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}
