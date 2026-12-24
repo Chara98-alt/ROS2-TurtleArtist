@@ -1,9 +1,0 @@
-shape_server:
-  ros__parameters:
-    linear_speed: 2.0
-
-turtle_follower:
-  ros__parameters:
-    target_frame: 'turtle1'
-    scale_forward_speed: 0.5
-    scale_rotation_rate: 1.0

@@ -10,6 +10,7 @@ import math
 from turtlesim.msg import Pose
 import numpy as np
 from std_msgs.msg import Int16
+from turtlesim.srv import SetPen
 
 # from docs
 def quaternion_from_euler(ai, aj, ak):
@@ -53,15 +54,21 @@ class ShapeServer(Node):
             '/turtle1/rotate_absolute',
         )
         self.declare_parameter('linear_speed', 1.0)
-        
+        self.declare_parameter('angular_speed', 1.0)
+        self.declare_parameter('pen_color', [255, 255, 255])
+
+        self.current_theta = 0
+
         self.tf_broadcaster = TransformBroadcaster(self)
         self.pose_subs = self.create_subscription(Pose, '/turtle1/pose', self.handle_turtle_pose, 10)
+        self.pen_client = self.create_client(SetPen, '/turtle1/set_pen')
 
         self.publisher_turtle1 = self.create_publisher(Twist, 'turtle1/cmd_vel', 10)
         self.stats_publisher_dist = self.create_publisher(Int16, 'stats_distance', 10)
         self.stats_publisher_no_of_shapes = self.create_publisher(Int16, 'stats_completed_shapes', 10)
 
     def handle_turtle_pose(self, msg):
+        self.current_theta = msg.theta
         t = TransformStamped()
 
         t.header.stamp = self.get_clock().now().to_msg()
@@ -85,6 +92,9 @@ class ShapeServer(Node):
     def cb_group(self):
         ...
 
+    def set_pen_color(self):
+        ...
+
     def cancel_callback(self, handle_idk):
         self.get_logger().info('Cancelled the goal')
         return CancelResponse.ACCEPT
@@ -97,16 +107,33 @@ class ShapeServer(Node):
         
         return GoalResponse.ACCEPT
 
-    def straight_turtle(self, size):
+    def straight_turtle(self, size, handle):
+        # msg = Twist()
+        # msg.linear.x = float(size)
+        # msg.angular.z = 0.0
+        # self.publisher_turtle1.publish(msg)
+        # time.sleep(1.0)
+
+        speed = float(self.get_parameter('linear_speed').value)
+        duration = float(size)/speed
         msg = Twist()
-        msg.linear.x = float(size)
+        msg.linear.x = speed
         msg.angular.z = 0.0
-        self.publisher_turtle1.publish(msg)
-        time.sleep(1.0)
+        start_time = time.monotonic()
+        while time.monotonic() - start_time < duration:
+            if handle.is_cancel_requested:
+                self.publisher_turtle1.publish(Twist())  # stop immediately
+                return False
+            self.publisher_turtle1.publish(msg)
+            time.sleep(0.1)
+
+        stop_msg = Twist()
+        self.publisher_turtle1.publish(stop_msg)
         
         msg = Int16()
         msg.data = int(size)
         self.stats_publisher_dist.publish(msg)
+        return True
 
     def rotate_turtle(self, angle):
         goal = RotateAbsolute.Goal()
@@ -121,22 +148,42 @@ class ShapeServer(Node):
         result = result_future.result().result
         self.get_logger().info('Rotation complete')
 
+        '''angular_speed = float(self.get_parameter('angular_speed').value)
+        msg = Twist()
+        while rclpy.ok():
+            error = math.atan2(
+                math.sin(angle - self.current_theta),
+                math.cos(angle - self.current_theta)
+            )
+
+            if abs(error) < 0.02:
+                break
+
+            msg.angular.z = angular_speed if error > 0 else -angular_speed
+            self.publisher_turtle1.publish(msg)
+            time.sleep(0.02)'''
+
 
     def draw_square(self, size, handle):
         side_angles = [math.pi/2, math.pi, -math.pi/2]
         count = 1
-        self.straight_turtle(size)
-        self.get_logger().info('Current_side: 1')
+        self.straight_turtle(size, handle)
         for i in side_angles:
             feedback_msg = ShapeDraw.Feedback()
             feedback_msg.side_complete = count
             feedback_msg.percentage_complete = int((count) * (100/4))
             self.rotate_turtle(i)
-            self.straight_turtle(size)
+            r = self.straight_turtle(size, handle)
+            if not r:
+                break
             handle.publish_feedback(feedback_msg)
             count += 1
 
         self.rotate_turtle(0)
+        feedback_msg = ShapeDraw.Feedback()
+        feedback_msg.side_complete = count
+        feedback_msg.percentage_complete = int((count) * (100/4))
+        handle.publish_feedback(feedback_msg)
 
         msg = Int16()
         msg.data = 1
@@ -144,17 +191,24 @@ class ShapeServer(Node):
         
 
     def draw_triangle(self, size, handle):
-        side_angles = [2 * math.pi / 3, -2 * math.pi / 3, 0.0]
+        side_angles = [(2.0/3)*math.pi, (-2/3.0)*math.pi, 0.0]
         count = 1
         percent = 100
         for i in side_angles:
             feedback_msg = ShapeDraw.Feedback()
             feedback_msg.side_complete = count
             feedback_msg.percentage_complete = int((count) * (100/3))
-            self.straight_turtle(size)
+            r = self.straight_turtle(size, handle)
+            if not r:
+                break
             self.rotate_turtle(i)
             handle.publish_feedback(feedback_msg)
             count += 1
+
+        feedback_msg = ShapeDraw.Feedback()
+        feedback_msg.side_complete = count
+        feedback_msg.percentage_complete = int((count) * (100/3))
+        handle.publish_feedback(feedback_msg)
 
         msg = Int16()
         msg.data = 1
@@ -162,6 +216,14 @@ class ShapeServer(Node):
         
     
     def execute_callback(self, action_temp_handle):
+
+        rgb = self.get_parameter('pen_color').value
+        req = SetPen.Request()
+        req.r = int(rgb[0])
+        req.g = int(rgb[1])
+        req.b = int(rgb[2])
+        self.pen_client.call_async(req)
+
         target_shape_name = action_temp_handle.request.shape_name
         if target_shape_name == 'triangle':
             self.draw_triangle(action_temp_handle.request.side_size, action_temp_handle)

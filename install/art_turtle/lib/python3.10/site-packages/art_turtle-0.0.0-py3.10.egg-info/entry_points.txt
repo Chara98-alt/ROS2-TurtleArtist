@@ -1,6 +1,0 @@
-[console_scripts]
-getstats_service = art_turtle.getstats_service:main
-shape_server = art_turtle.shape_server:main
-stats = art_turtle.stats:main
-turtle_follower = art_turtle.turtle_follower:main
-

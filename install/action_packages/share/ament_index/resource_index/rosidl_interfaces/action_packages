@@ -1,8 +1,0 @@
-action/ShapeDraw.action
-action/ShapeDraw.idl
-msg/TwoInt.idl
-msg/TwoInt.msg
-srv/TwoIntSrv.idl
-srv/TwoIntSrv.srv
-srv/TwoIntSrv_Request.msg
-srv/TwoIntSrv_Response.msg

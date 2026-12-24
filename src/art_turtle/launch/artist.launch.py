@@ -19,8 +19,15 @@ def generate_launch_description():
         description='Default linear speed for turtle1',
     )
 
+    pen_arg = DeclareLaunchArgument(
+        'pen_color',
+        default_value='[255, 255, 255]',
+        description='RGB'
+    )
+
     return LaunchDescription([
         linear_speed,
+        pen_arg,
         Node(
             package='turtlesim',
             executable='turtlesim_node',
@@ -38,7 +45,10 @@ def generate_launch_description():
             name='shape_server',
             parameters=[
                 config,
-                {'linear_speed': LaunchConfiguration('linear_speed')},
+                {
+                    'linear_speed': LaunchConfiguration('linear_speed'),
+                    'pen_color': LaunchConfiguration('pen_color')    
+                },
             ],
             output='screen',
         ),
